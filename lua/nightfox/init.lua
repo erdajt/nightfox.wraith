@@ -1,0 +1,112 @@
+-- nightfox for wraith.
+local M = {}
+
+-- palettes holds the colors of each theme by the name it is chosen with.
+M.palettes = {
+	nightfox = {
+		bg = "#192330",
+		fg = "#cdcecf",
+		muted = "#71839b",
+		accent = "#719cd6",
+		second = "#9d79d6",
+		border = "#39506d",
+		warn = "#dbc074",
+		user_bg = "#212e3f",
+		variable = "#81b29a",
+		hint_quit = "#c94f6d",
+		hint_refresh = "#63cdcf",
+		hint_cancel = "#dbc074",
+	},
+	nordfox = {
+		bg = "#2e3440",
+		fg = "#cdcecf",
+		muted = "#7e8188",
+		accent = "#88c0d0",
+		second = "#b48ead",
+		border = "#5a657d",
+		warn = "#ebcb8b",
+		user_bg = "#39404f",
+		variable = "#a3be8c",
+		hint_quit = "#bf616a",
+		hint_refresh = "#81a1c1",
+		hint_cancel = "#ebcb8b",
+	},
+	carbonfox = {
+		bg = "#161616",
+		fg = "#f2f4f8",
+		muted = "#7b7c7e",
+		accent = "#78a9ff",
+		second = "#be95ff",
+		border = "#535353",
+		warn = "#08bdba",
+		user_bg = "#252525",
+		variable = "#25be6a",
+		hint_quit = "#ee5396",
+		hint_refresh = "#33b1ff",
+		hint_cancel = "#08bdba",
+	},
+	duskfox = {
+		bg = "#232136",
+		fg = "#e0def4",
+		muted = "#6e6a86",
+		accent = "#569fba",
+		second = "#c4a7e7",
+		border = "#4b4673",
+		warn = "#f6c177",
+		user_bg = "#2d2a45",
+		variable = "#a3be8c",
+		hint_quit = "#eb6f92",
+		hint_refresh = "#9ccfd8",
+		hint_cancel = "#f6c177",
+	},
+	terafox = {
+		bg = "#152528",
+		fg = "#e6eaea",
+		muted = "#587b7b",
+		accent = "#5a93aa",
+		second = "#ad5c7c",
+		border = "#2d4f56",
+		warn = "#fda47f",
+		user_bg = "#1d3337",
+		variable = "#7aa4a1",
+		hint_quit = "#e85c51",
+		hint_refresh = "#a1cdd8",
+		hint_cancel = "#fda47f",
+	},
+	dayfox = {
+		bg = "#f6f2ee",
+		fg = "#3d2b5a",
+		muted = "#824d5b",
+		accent = "#2848a9",
+		second = "#6e33ce",
+		border = "#aab0ad",
+		warn = "#ac5402",
+		user_bg = "#dbd1dd",
+		variable = "#396847",
+		hint_quit = "#a5222f",
+		hint_refresh = "#287980",
+		hint_cancel = "#ac5402",
+	},
+	dawnfox = {
+		bg = "#faf4ed",
+		fg = "#575279",
+		muted = "#a8a3b3",
+		accent = "#286983",
+		second = "#907aa9",
+		border = "#bdbfc9",
+		warn = "#ea9d34",
+		user_bg = "#ebe0df",
+		variable = "#618774",
+		hint_quit = "#b4637a",
+		hint_refresh = "#56949f",
+		hint_cancel = "#ea9d34",
+	},
+}
+
+function M.setup()
+	for name, palette in pairs(M.palettes) do
+		wraith.theme.register(name, palette)
+	end
+end
+
+return M
